@@ -39,8 +39,38 @@
     <div class="container header-container">
       <!-- Replicated Physical Signboard Logo Lockup -->
       <a href="#home" class="logo-lockup" aria-label="Saffron Inn Home">
-        <div class="logo-badge">
-          <span class="logo-letter">S</span>
+        <div class="logo-signboard-svg">
+          <svg viewBox="0 0 200 200" width="100%" height="100%" aria-hidden="true">
+            <!-- Background Circle Plate -->
+            <circle cx="100" cy="100" r="95" fill="#F7F2E9" stroke="#1E1A17" stroke-width="5"/>
+            <circle cx="100" cy="100" r="90" fill="none" stroke="#1E1A17" stroke-width="1.5"/>
+            
+            <!-- Paths for text -->
+            <path id="svg-top-path" d="M 32,100 A 68,68 0 0,1 168,100" fill="none"/>
+            <path id="svg-bottom-path-1" d="M 26,100 A 74,74 0 0,0 174,100" fill="none"/>
+            <path id="svg-bottom-path-2" d="M 36,100 A 64,64 0 0,0 164,100" fill="none"/>
+            
+            <!-- Top Text (GSTIN) -->
+            <text>
+              <textPath href="#svg-top-path" startOffset="50%" text-anchor="middle" fill="#1E1A17" font-family="'Oswald', sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.5">GSTIN. 09AEXFS3686P1ZK</textPath>
+            </text>
+            
+            <!-- Center Text (Wordmark and Tagline) -->
+            <g transform="skewX(-6) translate(10 -2)">
+              <text x="100" y="98" fill="#8B2E2A" font-family="'Lobster', cursive" font-size="28" text-anchor="middle">Saffron Inn</text>
+              <text x="100" y="116" fill="#1E1A17" font-family="'Oswald', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5" text-anchor="middle">Hospitality-Luxury</text>
+            </g>
+            
+            <!-- Bottom Text Line 1 -->
+            <text>
+              <textPath href="#svg-bottom-path-1" startOffset="50%" text-anchor="middle" fill="#1E1A17" font-family="'Oswald', sans-serif" font-size="7.2" font-weight="700" letter-spacing="0.1">AE-179, GOLF LINK-1, NEAR INDIAN EXPO MART,</textPath>
+            </text>
+            
+            <!-- Bottom Text Line 2 -->
+            <text>
+              <textPath href="#svg-bottom-path-2" startOffset="50%" text-anchor="middle" fill="#1E1A17" font-family="'Oswald', sans-serif" font-size="7.2" font-weight="700" letter-spacing="0.1">PARI CHOWK, GREATER NOIDA</textPath>
+            </text>
+          </svg>
         </div>
         <div class="logo-text">
           <h1 class="logo-wordmark">Saffron Inn</h1>
@@ -208,7 +238,7 @@
         <div class="about-content">
           <span class="section-badge">Welcome to Saffron Inn</span>
           <h2 class="section-title">Clean, Secure & Affordable Stays Near India Expo Mart</h2>
-          <p class="section-desc">At Saffron Inn, we bridge the gap between premium comfort and pocket-friendly rates. Nestled in the quiet residential locality of Ansal Golf Links 1, Greater Noida, our hotel is located just 5 minutes away from the major business hub, India Expo Mart, and the central Pari Chowk transit circle.</p>
+          <p class="section-desc">At Saffron Inn, we bridge the gap between premium comfort and pocket-friendly rates. Nestled in the quiet residential sector of AE-179, Golf Link-1, Greater Noida, our hotel is located just 5 minutes away from the major business hub, India Expo Mart, and the central Pari Chowk transit circle.</p>
           <p class="section-desc">Whether you are a business executive visiting for trade exhibitions, a family on holiday, or a couple seeking a safe and peaceful getaway, our courteous round-the-clock staff is committed to making you feel at home. Experience clean linens, highly hygienic washrooms, seamless WiFi, and generous hospitality.</p>
           
           <div class="about-features-grid">
@@ -615,7 +645,7 @@
           <!-- Slide 2 -->
           <div class="review-slide">
             <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p class="review-text">"Stayed here with family for 3 days for a marriage. Safe environment, 24/7 front desk was very helpful with local logistics, and rooms were sanitised. Unbeatable budget value for money in Ansal Links."</p>
+            <p class="review-text">"Stayed here with family for 3 days for a marriage. Safe environment, 24/7 front desk was very helpful with local logistics, and rooms were sanitised. Unbeatable budget value for money in Golf Link-1."</p>
             <div class="review-author">- Meera Nair, Bangalore</div>
             <div class="review-meta">Stayed in Deluxe Family Room • Family Trip</div>
           </div>
@@ -649,7 +679,7 @@
         <div class="location-info">
           <span class="section-badge">How to Find Us</span>
           <h2 class="section-title">Conveniently Located in Greater Noida</h2>
-          <p class="location-desc">Saffron Inn is situated in the peaceful, green, and highly accessible residential sector of <strong>Block A, Ansal Golf Links 1, Greater Noida, Uttar Pradesh 201315</strong>. It provides safe gated access and is free from highway noises.</p>
+          <p class="location-desc">Saffron Inn is situated in the peaceful, green, and highly accessible residential sector of <strong>AE-179, Golf Link-1, Greater Noida, Uttar Pradesh 201315</strong>. Located near India Expo Mart and Pari Chowk, it provides safe gated access and is free from highway noises.</p>
           
           <div class="landmarks-box">
             <h3>Nearby Landmarks & Transit</h3>
@@ -669,7 +699,7 @@
             </ul>
           </div>
 
-          <a href="https://www.google.com/maps/dir//Block+A,+Ansal+Golf+Links+1,+Greater+Noida,+Uttar+Pradesh+201315/@28.450536,77.502845" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-icon">
+          <a href="https://www.google.com/maps/dir//AE-179,+Golf+Link-1,+Greater+Noida,+Uttar+Pradesh+201315/@28.450536,77.502845" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-icon">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon">
               <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/>
               <line x1="9" y1="3" x2="9" y2="18"/>
@@ -681,7 +711,7 @@
         <div class="map-wrapper shadow-box">
           <!-- Google Maps Embed for: Block A, Ansal Golf Links 1, Greater Noida -->
           <iframe 
-            src="https://maps.google.com/maps?q=Saffron%20Inn%20Block%20A%20Ansal%20Golf%20Links%201%20Greater%20Noida%20Uttar%20Pradesh%20201315&t=&z=15&ie=UTF8&iwloc=&output=embed" 
+            src="https://maps.google.com/maps?q=Saffron%20Inn%20AE-179%20Golf%20Link-1%20Greater%20Noida%20Uttar%20Pradesh%20201315&t=&z=15&ie=UTF8&iwloc=&output=embed" 
             width="100%" 
             height="100%" 
             style="border:0;" 
@@ -806,7 +836,7 @@
               </div>
               <div class="cc-info">
                 <h4>Hotel Address</h4>
-                <p class="cc-value">Block A, Ansal Golf Links 1, Greater Noida, UP 201315</p>
+                <p class="cc-value">AE-179, Golf Link-1, Near India Expo Mart, Greater Noida, UP 201315</p>
                 <span class="cc-sub">Guarded gated residential entrance</span>
               </div>
             </div>
@@ -835,8 +865,38 @@
         <!-- Logo Col -->
         <div class="footer-col brand-col">
           <a href="#home" class="logo-lockup reverse-logo">
-            <div class="logo-badge">
-              <span class="logo-letter">S</span>
+            <div class="logo-signboard-svg">
+              <svg viewBox="0 0 200 200" width="100%" height="100%" aria-hidden="true">
+                <!-- Background Circle Plate -->
+                <circle cx="100" cy="100" r="95" fill="#F7F2E9" stroke="#1E1A17" stroke-width="5"/>
+                <circle cx="100" cy="100" r="90" fill="none" stroke="#1E1A17" stroke-width="1.5"/>
+                
+                <!-- Paths for text -->
+                <path id="svg-foot-top-path" d="M 32,100 A 68,68 0 0,1 168,100" fill="none"/>
+                <path id="svg-foot-bottom-path-1" d="M 26,100 A 74,74 0 0,0 174,100" fill="none"/>
+                <path id="svg-foot-bottom-path-2" d="M 36,100 A 64,64 0 0,0 164,100" fill="none"/>
+                
+                <!-- Top Text (GSTIN) -->
+                <text>
+                  <textPath href="#svg-foot-top-path" startOffset="50%" text-anchor="middle" fill="#1E1A17" font-family="'Oswald', sans-serif" font-size="8.5" font-weight="700" letter-spacing="0.5">GSTIN. 09AEXFS3686P1ZK</textPath>
+                </text>
+                
+                <!-- Center Text (Wordmark and Tagline) -->
+                <g transform="skewX(-6) translate(10 -2)">
+                  <text x="100" y="98" fill="#8B2E2A" font-family="'Lobster', cursive" font-size="28" text-anchor="middle">Saffron Inn</text>
+                  <text x="100" y="116" fill="#1E1A17" font-family="'Oswald', sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.5" text-anchor="middle">Hospitality-Luxury</text>
+                </g>
+                
+                <!-- Bottom Text Line 1 -->
+                <text>
+                  <textPath href="#svg-foot-bottom-path-1" startOffset="50%" text-anchor="middle" fill="#1E1A17" font-family="'Oswald', sans-serif" font-size="7.2" font-weight="700" letter-spacing="0.1">AE-179, GOLF LINK-1, NEAR INDIAN EXPO MART,</textPath>
+                </text>
+                
+                <!-- Bottom Text Line 2 -->
+                <text>
+                  <textPath href="#svg-foot-bottom-path-2" startOffset="50%" text-anchor="middle" fill="#1E1A17" font-family="'Oswald', sans-serif" font-size="7.2" font-weight="700" letter-spacing="0.1">PARI CHOWK, GREATER NOIDA</textPath>
+                </text>
+              </svg>
             </div>
             <div class="logo-text">
               <span class="logo-wordmark">Saffron Inn</span>
@@ -876,7 +936,7 @@
               <strong>Email:</strong> <a href="mailto:nandsinghrathore65@gmail.com">nandsinghrathore65@gmail.com</a>
             </li>
             <li>
-              <strong>Address:</strong> Block A, Ansal Golf Links 1, Greater Noida, Uttar Pradesh 201315 (Near India Expo Mart / Pari Chowk)
+              <strong>Address:</strong> AE-179, Golf Link-1, Greater Noida, Uttar Pradesh 201315 (Near India Expo Mart / Pari Chowk)
             </li>
             <li>
               <strong>Desk:</strong> Available 24 Hours / 7 Days
