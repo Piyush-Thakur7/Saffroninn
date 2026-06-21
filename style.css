@@ -1691,7 +1691,7 @@ a.contact-card:hover .cc-info h4 {
   animation: fadeUp 1.2s cubic-bezier(0.25, 0.8, 0.25, 1) forwards;
 }
 
-/* 18. Responsive Media Queries (Mobile First) */
+/* 18. Responsive Media Queries (Mobile-First Polish) */
 
 @media (max-width: 1024px) {
   .about-grid, .location-grid, .contact-grid {
@@ -1739,6 +1739,10 @@ a.contact-card:hover .cc-info h4 {
     display: flex;
   }
   
+  .call-btn {
+    padding: 8px 14px;
+  }
+  
   .call-btn .desktop-text {
     display: none;
   }
@@ -1751,7 +1755,7 @@ a.contact-card:hover .cc-info h4 {
   .hero-section {
     padding-top: var(--header-height-mobile);
     height: auto;
-    padding-bottom: 80px;
+    padding-bottom: 70px;
     min-height: auto;
   }
   
@@ -1764,19 +1768,20 @@ a.contact-card:hover .cc-info h4 {
   
   .hero-ctas {
     justify-content: center;
+    width: 100%;
   }
   
-  /* Trust Bar responsive layout */
+  /* Trust Bar responsive layout: 2x2 grid instead of 1 column for compactness */
   .trust-bar {
     margin-top: 0;
     border-radius: 0;
-    padding: 25px 0;
+    padding: 20px 0;
   }
   
   .trust-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-    text-align: center;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    text-align: left;
   }
   
   .trust-divider {
@@ -1784,12 +1789,14 @@ a.contact-card:hover .cc-info h4 {
   }
   
   .trust-item {
-    justify-content: center;
+    justify-content: flex-start;
+    padding: 5px 10px;
   }
   
   /* Grids and general columns */
   .about-grid, .location-grid, .contact-grid {
     grid-template-columns: 1fr;
+    gap: 35px;
   }
   
   .about-image-wrapper {
@@ -1800,24 +1807,38 @@ a.contact-card:hover .cc-info h4 {
     height: 300px;
   }
   
+  .about-features-grid {
+    grid-template-columns: 1fr; /* Stack features on mobile to avoid squeezing */
+    gap: 15px;
+  }
+  
   .rooms-grid {
     grid-template-columns: 1fr;
+    gap: 25px;
   }
   
   .amenities-grid {
     grid-template-columns: 1fr;
+    gap: 20px;
   }
   
+  /* Beautiful 2-column gallery grid on mobile instead of stacking vertically */
   .gallery-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
   }
   
   .gallery-item {
-    height: 220px;
+    height: 180px;
   }
   
   .reviews-slider-container {
-    padding: 50px 30px 30px;
+    padding: 40px 20px 25px;
+  }
+  
+  .review-text {
+    font-size: 15px;
+    margin-bottom: 20px;
   }
   
   .slider-arrow {
@@ -1835,6 +1856,7 @@ a.contact-card:hover .cc-info h4 {
   
   .footer-grid {
     grid-template-columns: 1fr;
+    gap: 30px;
   }
   
   .footer-col:last-child {
@@ -1844,4 +1866,134 @@ a.contact-card:hover .cc-info h4 {
   .lightbox-prev, .lightbox-next {
     display: none;
   }
+  
+  .lightbox-close {
+    top: 20px;
+    right: 20px;
+    font-size: 36px;
+  }
 }
+
+/* Specific optimizations for standard phone sizes (max-width: 480px) */
+@media (max-width: 480px) {
+  .container {
+    padding-right: 15px;
+    padding-left: 15px;
+  }
+
+  .logo-wordmark {
+    font-size: 22px;
+  }
+  
+  .logo-badge {
+    width: 38px;
+    height: 38px;
+  }
+  
+  .logo-letter {
+    font-size: 22px;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-subtitle {
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  .hero-ctas .btn {
+    width: 100%; /* Full width buttons stacking on small devices */
+  }
+
+  .about-img {
+    height: 240px;
+  }
+
+  .experience-badge {
+    padding: 10px 16px;
+    bottom: 15px;
+    left: 15px;
+  }
+
+  .exp-num {
+    font-size: 24px;
+  }
+
+  .gallery-item {
+    height: 140px;
+  }
+
+  .map-wrapper {
+    height: 300px; /* Shorter map so scrolling past is easier */
+  }
+
+  .contact-form-wrapper {
+    padding: 24px 15px;
+  }
+
+  .reviews-google-badge {
+    padding: 16px 20px;
+  }
+
+  .success-box {
+    padding: 30px 20px;
+  }
+}
+
+/* Tweaks for ultra-narrow devices (max-width: 375px like iPhone SE) */
+@media (max-width: 375px) {
+  .logo-wordmark {
+    font-size: 19px;
+  }
+
+  .logo-badge {
+    width: 32px;
+    height: 32px;
+    gap: 8px;
+  }
+
+  .logo-letter {
+    font-size: 19px;
+  }
+
+  .logo-tagline {
+    font-size: 10px;
+    letter-spacing: 1.5px;
+  }
+
+  /* Hide call button text entirely, leaving only phone icon to prevent overlapping */
+  .call-btn {
+    padding: 8px 10px;
+    border-radius: 50%;
+    width: 36px;
+    height: 36px;
+  }
+
+  .call-btn svg {
+    margin-right: 0;
+  }
+
+  .call-btn .mobile-text {
+    display: none !important;
+  }
+
+  .trust-grid {
+    grid-template-columns: 1fr; /* Stack stats on very small screens */
+    text-align: center;
+  }
+
+  .trust-item {
+    justify-content: center;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr; /* Single column gallery on extremely small screens */
+  }
+
+  .gallery-item {
+    height: 180px;
+  }
+}
+
